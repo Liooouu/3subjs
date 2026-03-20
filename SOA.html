@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statement of Account</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link href="SOA.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+
+    <img src="images/logo.png" alt="School Logo" class="shield">
+
+    <div class="brand-text">
+      <h1>BLUE ISLE INTEGRATED SCHOOL</h1>
+      <p>Science and Technology</p>
+    </div>
+  </div>
+
+  <div class="user-info">
+    <div class="name">Hi, Samantha Dela Torre</div>
+    <div class="role"><span class="role-icon">👤</span> Student</div>
+  </div>
+</header>
+
+<main>
+
+  <div class="left-col">
+    <div class="id-card">
+      <div class="avatar-ring">
+        <img src="images/student.jpg" alt="Student" class="avatar-img">
+      </div>
+
+      <p class="lrn">LRN: 4025126432</p>
+
+      <div class="card-info-box">
+        <div class="card-name">Samantha L. Dela Torre</div>
+        <div class="card-email">delatorre.samanthabiis@gmail.com</div>
+        <div class="card-phone">0927 342 6432</div>
+      </div>
+
+      <div class="card-quote-box">"Everything came from tabula rasa."</div>
+
+      <div class="card-motto">
+        <div class="bold-line">Make Your Mark</div>
+        <div class="italic-line">Plant a Good Seed</div>
+      </div>
+    </div>
+
+    <div class="more-card">
+      <h3>More</h3>
+      <button class="logout-btn">Log out</button>
+    </div>
+
+  </div>
+
+  <div class="right-col">
+    <div class="soa-card">
+
+      <div class="soa-header">
+        <h2>Statement of Account</h2>
+
+        <div class="soa-actions">
+          <button class="btn-return" onclick="history.back()">↩ Return</button>
+
+          <div class="dropdown-wrapper">
+            <button class="btn-year" onclick="toggleDropdown()">Academic Year ▾</button>
+            <ul class="dropdown-menu" id="yearMenu">
+              <li class="active">2024–2025</li>
+              <li>2023–2024</li>
+              <li>2022–2023</li>
+              <li>2021–2022</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <table class="soa-table">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Year Level</th>
+            <th>Available Balance</th>
+            <th>Attachment File</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dela Torre, Samantha L.</td>
+            <td>Grade 6</td>
+            <td><span class="balance-amount">₱10,245.00</span></td>
+            <td><button class="btn-view">View</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+</main>
+
+<script src="SOA.js"></script>
+
+</body>
+</html>
